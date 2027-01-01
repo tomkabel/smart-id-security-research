@@ -1,5 +1,5 @@
 # Smart-ID+ Migration Stall: The EUDIW Priority Conflict
-*Generated: 2026-06-14 | Sources: 26 | Confidence: High*
+*Generated: 2026-06-14 | Sources: 27 | Confidence: High*
 
 ## Executive Summary
 
@@ -72,7 +72,7 @@ The Estonian state cannot compel banks to adopt Smart-ID+. Banks fall under the 
 
 Smart-ID commands nearly **60% market share** in Estonia (vs. ~23% for ID card, remainder for Mobiil-ID). The system's critical weakness: authentication can be initiated remotely, meaning a fraudster only needs to trick a victim into confirming a Smart-ID prompt on their phone during a phone call. Unlike the old code-card system, Smart-ID has **no payment limit**.
 
-The scale: fraud cases in Estonia reached **€23 million** in 2025. Paršovs argued that banks, not victims, should bear responsibility because "it is the bank's responsibility not to accept insecure authentication methods." ([BNN News, Jan 2026](https://bnn-news.com/cybersecurity-expert-estonian-banks-fail-to-implement-security-measures-against-smart-id-phishing-276140))
+The scale: RIA reported that people in Estonia lost **€29 million** to fraud in 2025. Paršovs argued that banks, not victims, should bear responsibility because "it is the bank's responsibility not to accept insecure authentication methods." ([RIA, Feb 2026](https://www.ria.ee/en/surge-scams-costs-estonian-people-29-million-euros); [BNN News, Jan 2026](https://bnn-news.com/cybersecurity-expert-estonian-banks-fail-to-implement-security-measures-against-smart-id-phishing-276140))
 
 Smart-ID+ addresses this by:
 - **Same-device auth**: On smartphones, authentication can only be initiated from the same device — this flow does close the remote phone-call phishing vector.
@@ -84,7 +84,7 @@ Smart-ID+ addresses this by:
 The deadlock has now broken, driven by three converging factors:
 
 1. **EUDIW specifications stabilized**: Implementing acts are published, ARF is mature, large-scale pilots are complete
-2. **Fraud pressure became untenable**: €23M in fraud losses created public and regulatory pressure
+2. **Fraud pressure became untenable**: €29M in fraud losses created public and regulatory pressure
 3. **Phased approach emerged**: Banks can implement Smart-ID+ as an interim security layer while EUDIW integration proceeds in parallel
 
 The rollout sequence as of June 13, 2026:
@@ -177,6 +177,7 @@ The two address overlapping but distinct domains. Smart-ID+ is an existing authe
 24. [POTENTIAL Pilot Final Results: 6 Use Cases, 5 Lessons for Every Relying Party](https://eidas-pro.com/blog/potential-pilot-final-results-6-use-cases-5-lessons-relying-parties) — eIDAS Pro Blog, Apr 27, 2026. Large-scale pilot results.
 25. [Trust and competition in digital identity in Europe](https://e-estonia.com/trust-and-competition_in-digital-identity-in-europe/) — e-Estonia (Kalev Pihl interview), Apr 20, 2026. SK's positioning on competition and EUDIW.
 26. [How can financial institutions leverage eIDAS 2.0 for strong growth?](https://regtechanalyst.com/how-can-financial-institutions-leverage-eidas-2-0-for-strong-growth/) — RegTech Analyst, Mar 12, 2026. Credential-validation accountability under EUDIW.
+27. [A surge in scams costs Estonian people 29 million euros](https://www.ria.ee/en/surge-scams-costs-estonian-people-29-million-euros) — RIA, Feb 11, 2026. 2025 fraud-loss total for Estonia.
 
 ## Methodology
 
