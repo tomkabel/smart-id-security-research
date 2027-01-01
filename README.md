@@ -16,7 +16,7 @@ Independent security research on Smart-ID authentication and cross-device eID vu
 </div>
 
 > [!IMPORTANT]
-> This repository documents vulnerabilities that were reported to SK ID Solutions before publication. See the [responsible disclosure timeline](docs/05-enforcement/responsible-disclosure-timeline.md). The material is for education and defensive research; it is not legal advice.
+> This repository documents vulnerabilities that were reported to SK ID Solutions before publication. See the [responsible disclosure timeline](docs/05-enforcement/responsible-disclosure-timeline.md). The material is for education and defensive research; it is not legal advice. The author is not a lawyer — for legal advice on regulatory compliance, liability or enforcement, consult a qualified legal professional.
 
 ## What this covers
 
@@ -90,10 +90,11 @@ Comparative standards analysis, architecture review against established framewor
 │   ├── 06-supplementary-research/
 │   ├── 07-opinion-editorials/
 │   └── public/                     # Logo and favicons
-├── 06-archived/                    # Notes from the pre-reorganisation layout
+├── CONTRIBUTING.md                 # Contributor guide (site architecture, commands, conventions)
+├── research/                       # Supporting research notes outside the VitePress site
 ├── .github/workflows/deploy.yml    # Build on PRs, deploy to Pages on master
 ├── CITATION.cff                    # "Cite this repository" metadata
-├── LICENSE                         # CC BY 4.0 (research content)
+├── LICENSE                         # CC BY 4.0 (original research content)
 ├── LICENSES/MIT.txt                # MIT license for the docs site build system and config
 └── package.json                    # VitePress toolchain
 ```
@@ -127,9 +128,9 @@ GitHub's **Cite this repository** button reads [`CITATION.cff`](CITATION.cff) an
 
 ## License
 
-- **Research content** – [Creative Commons Attribution 4.0 International](LICENSE). You may share and adapt it, including commercially, with attribution.
-- **Site build configuration** – MIT, see [`LICENSES/MIT.txt`](LICENSES/MIT.txt).
-- **Third-party material** keeps its original license. The SK ID Solutions documentation reproduced in [`docs/03-regulatory-framework/suggested-security-measures.md`](docs/03-regulatory-framework/suggested-security-measures.md) belongs to SK ID Solutions AS and appears here for analysis.
+- **Research content** – [Creative Commons Attribution 4.0 International](LICENSE). You may share and adapt it, including commercially, with attribution. This grant covers original research content authored for this project; it does not extend to third-party material reproduced within `docs/`, which remains under its own license or permission terms.
+- **Site build configuration** – MIT, see [`LICENSES/MIT.txt`](LICENSES/MIT.txt) (applies to the VitePress configuration, deployment workflows and root build tooling).
+- **Third-party material** keeps its original license. The SK ID Solutions documentation reproduced in [`docs/03-regulatory-framework/suggested-security-measures.md`](docs/03-regulatory-framework/suggested-security-measures.md) belongs to SK ID Solutions AS and appears here for non-commercial analytical/research commentary; its inclusion is not asserted as a settled fair-use determination. Anyone relying on it beyond quotation for commentary should confirm permission with SK ID Solutions AS directly.
 
 ---
 
