@@ -1,9 +1,9 @@
 # Smart-ID+ Migration Stall: The EUDIW Priority Conflict
-*Generated: 2026-06-14 | Sources: 12 | Confidence: High*
+*Generated: 2026-06-14 | Sources: 26 | Confidence: High*
 
 ## Executive Summary
 
-Estonian banks delayed Smart-ID+ implementation for over a year after its June 2025 release; this report's hypothesis is that finite IT development resources were partly redirected toward the EU Digital Identity Wallet (EUDIW) obligations under eIDAS 2.0 Article 5f, though no direct bank statement confirms this causal link (see §3.1 below). Article 5f(2) creates a conditional acceptance obligation — it applies only to private relying parties already legally or contractually required to use strong user authentication, excludes micro and small enterprises, is triggered only on a user's voluntary request, and runs 36 months from the entry into force of the implementing acts under Article 5a(23)/5c(6) (those acts were adopted in late 2024) — it is not a blanket "all banks must accept EUDIW" mandate, and Article 5f itself specifies no particular sanction for non-compliance. Smart-ID+ remains an optional, regional security upgrade with no comparable legal deadline. The deadlock has now broken: as of June 2026, Bigbank became the first to launch Smart-ID+, LHV follows next week, and Swedbank and SEB plan rollout by end of year.
+Estonian banks delayed Smart-ID+ implementation for over a year after its June 2025 release; this report's hypothesis is that finite IT development resources were partly redirected toward the EU Digital Identity Wallet (EUDIW) obligations under eIDAS 2.0 Article 5f, though no direct bank statement confirms this causal link (see §3.1 below). Article 5f(2) creates a conditional acceptance obligation — it applies only to private relying parties already legally or contractually required to use strong user authentication, excludes micro and small enterprises, is triggered only on a user's voluntary request, and runs 36 months from the entry into force of the implementing acts under Article 5a(23)/5c(6) (those acts were adopted in late 2024) — it is not a blanket "all banks must accept EUDIW" mandate, and Article 5f itself specifies no particular sanction for non-compliance. Smart-ID+ remains an optional, regional security upgrade with no comparable legal deadline. The deadlock has now broken: as of June 2026, Bigbank became the first bank to launch Smart-ID+ (11 June), LHV was set to follow on 16 June, and Swedbank and SEB plan rollout by end of year.
 
 ## 1. The Resource Bottleneck: Two Competing Mandates
 
@@ -22,6 +22,18 @@ Banks in Estonia (and the broader EU) operate on rigid IT roadmaps with finite e
 
 Swedbank's head of financial crime prevention, Raul Vahtra, confirmed in January 2026: *"We have included this in our action plan and are starting development, but it must be understood that developments like this are technically quite complex and take some time."* ([ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade))
 
+### 1.1 Deployment timeline (sourced)
+
+| Date | Event |
+|------|-------|
+| June 2025 | SK ID Solutions releases Smart-ID+ API v3 for testing in the demo environment; production-ready from July 2025 ([SK ID Solutions](https://www.skidsolutions.eu/news/smart-id-experience-the-next-generation-of-secure-authentication-now/)) |
+| January 2026 | ERR reports Estonian banks "weighing up" Smart-ID+ adoption, not yet deploying ([ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade)) |
+| February 2026 | Estonian state portals (eesti.ee, Health Portal) introduce Smart-ID+ support from the end of February ([ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade)) |
+| 28 May 2026 | SK ID Solutions receives new eIDAS 2.0 certification for a qualified trust service ([SK ID Solutions, May 2026](https://www.skidsolutions.eu/news/sk-id-solutions-receives-new-eidas-2-0-certification-for-qualified-trust-service/)) |
+| 11 June 2026 | Bigbank becomes the first Estonian bank to launch Smart-ID+ ([ERR News, Jun 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade)) |
+| 16 June 2026 | LHV set to follow next Tuesday with its Smart-ID+ launch ([ERR News, Jun 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade)) |
+| Later 2026 | Swedbank and SEB expect to deploy "within this year" ([ERR News, Jun 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade)) |
+
 ## 2. EUDIW Timeline: Why It Dominated Bank Roadmaps
 
 The eIDAS 2.0 regulation created an inescapable compliance cascade that consumed bank IT planning:
@@ -35,6 +47,8 @@ The eIDAS 2.0 regulation created an inescapable compliance cascade that consumed
 > *"Where private relying parties … are required by Union or national law to use strong user authentication for online identification … also accept European Digital Identity Wallets."* — eIDAS 2.0, Article 5f(2)
 
 The Mobey Forum's Digital Identity Expert Group (including representatives from Nordea, DNB, HSBC, Erste Bank, Bank of Ireland) characterized the December 2026 readiness deadline as the point when banks must have integration strategies in place. Their report maps out role-based opportunities and practical use cases for financial institutions. ([Mobey Forum, May 2025](https://mobeyforum.org/mapping-the-business-case-banks-and-the-european-digital-identity-wallet/))
+
+Wallet readiness itself remained uncertain: reporting in late 2025 projected roughly 30–50 wallets by December 2026, not yet fully interoperable, with the Netherlands unlikely to meet the deadline and Bulgaria not yet started. ([Biometric Update, Dec 2025](https://www.biometricupdate.com/202512/will-the-eudi-wallet-be-ready-in-2026-experts-say-probably-not))
 
 ## 3. Why Smart-ID+ Was Deprioritized
 
@@ -62,7 +76,7 @@ The scale: fraud cases in Estonia reached **€23 million** in 2025. Paršovs ar
 
 Smart-ID+ addresses this by:
 - **Same-device auth**: On smartphones, authentication can only be initiated from the same device — this flow does close the remote phone-call phishing vector.
-- **QR cross-device auth**: On desktop/laptop, the user scans a QR code with their phone, which reduces (but does not eliminate) remote phishing risk. Scanning does not require the victim's physical presence at the fraudulent site: ERR reporting documents banks (including LHV) warning that a fraudster can display the QR code on a fake website while directing the victim to scan it over a phone call, relaying the session in real time. Same-device auth remains the stronger mitigation against this residual path.
+- **QR cross-device auth**: On desktop/laptop, the user scans a QR code with their phone, which reduces (but does not eliminate) remote phishing risk. Scanning does not require the victim's physical presence at the fraudulent site: ERR reporting documents banks (including LHV) warning that a fraudster can display the QR code on a fake website while directing the victim to scan it over a phone call, relaying the session in real time. Annika Goroško, head of retail banking at LHV: *"If fraudsters are actually in contact with the client, using a regular computer, and the person has a screen in front of them, then even with this solution they can display that QR code on a fraudulent website and the client can scan it in the same way."* ([ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade)) Same-device auth remains the stronger mitigation against this residual path.
 - Overall, Smart-ID+ substantially reduces the classic remote phone-call phishing pattern, particularly for same-device flows, but QR cross-device auth alone is risk reduction, not elimination.
 
 ## 5. The Turning Point: June 2026
@@ -73,18 +87,55 @@ The deadlock has now broken, driven by three converging factors:
 2. **Fraud pressure became untenable**: €23M in fraud losses created public and regulatory pressure
 3. **Phased approach emerged**: Banks can implement Smart-ID+ as an interim security layer while EUDIW integration proceeds in parallel
 
-The rollout sequence as of June 13–14, 2026:
+The rollout sequence as of June 13, 2026:
 
 | Bank | Status | Timeline |
 |------|--------|----------|
-| **Bigbank** | **Launched** | June 12, 2026 (first) |
-| **LHV** | Launching next | June 17, 2026 |
+| **Bigbank** | **Launched** | June 11, 2026 (first) |
+| **LHV** | Launching next | June 16, 2026 |
 | **Swedbank** | In development | "Within this year" |
 | **SEB** | In development | "Within this year" |
+
+LHV's head of financial crime prevention, Sandra Horma, said: *"We found the time was right. We've completed our checks and are sure we can now offer our customers significantly more secure service."* SEB fraud prevention chief Heigo Tark said: *"Our goal is to implement it as soon as possible. We currently expect to have it in place within this year."* ([ERR News, Jun 13, 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade))
 
 SK ID Solutions board member Liisa Luukin declared: *"Those attacks are now over"* — referring to the phone-call phishing vector that Smart-ID+ neutralizes. ([ERR News, Jun 13, 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade))
 
 The strategy has shifted from "delay until EUDIW" to **"blend Smart-ID+ with future EUDIW acceptance capabilities into a single, cohesive security layer."**
+
+## 6. SK ID Solutions Positioning for Coexistence
+
+SK ID Solutions is not resisting the EUDIW transition; its public positioning describes Smart-ID as an existing qualified trust service that can coexist with and support future wallet acceptance:
+
+- **eIDAS 2.0 certification:** on 28 May 2026 SK ID Solutions received new eIDAS 2.0 certification for a new qualified trust service related to Management of Remote Electronic Signature Creation Devices, described by SK as strengthening the legal and operational basis for Smart-ID. ([SK ID Solutions, May 2026](https://www.skidsolutions.eu/news/sk-id-solutions-receives-new-eidas-2-0-certification-for-qualified-trust-service/))
+- **Authentigate:** introduced in summer 2024, Authentigate aggregates multiple identity verification providers behind a single OpenID Connect integration point, which SK positions as reducing e-service integration effort. ([SK ID Solutions, Jan 2025](https://www.skidsolutions.eu/news/2024-launching-authentigate-and-expanding-smart-id/))
+- **Geographic expansion:** Smart-ID expanded to Belgium in 2024, its fifth European market, and SK reported active users in six countries (with hybrid models in Iceland, India and Armenia). In Lithuania, SK reported issuing 2,655,099 of 3,016,658 qualified e-signature certificates (88%) in 2024. ([SK ID Solutions, Jan 2025](https://www.skidsolutions.eu/news/2024-launching-authentigate-and-expanding-smart-id/), [SK ID Solutions, Dec 2025](https://www.skidsolutions.eu/news/from-estonia-to-europe-24-years-of-digital-trust/))
+- **Loss of the Estonian ID-card certificate business:** from the end of 2025, Zetes handles issuance and management of Estonian ID-card certificates. SK says it continues to validate and support the 2.8 million certificates already in circulation until they expire in November 2030, and continues to provide Mobile-ID and Smart-ID (more than 4 million combined users). ([SK ID Solutions, Dec 2025](https://www.skidsolutions.eu/news/from-estonia-to-europe-24-years-of-digital-trust/))
+- **Smart-ID+ as an incremental upgrade:** SK describes Smart-ID+ as delivered through an app update with no new installation, and prices Smart-ID per transaction (€0.0066–0.0475 depending on volume) with no licence fees; the identity-provider integration fee for qualified issuance is listed as €0. ([SK ID Solutions price list](https://www.skidsolutions.eu/price-list/))
+
+## 7. Comparison and Alternative Hypotheses
+
+### 7.1 Smart-ID+ and EUDIW are not binary alternatives
+
+The two address overlapping but distinct domains. Smart-ID+ is an existing authentication/signing product embedded in Baltic banking; EUDIW is a pan-European identity infrastructure with broader scope and lower current maturity. Their main differences in the comparison drawn from the sources:
+
+| Dimension | Smart-ID+ | EUDIW (eIDAS 2.0, Regulation (EU) 2024/1183) |
+|-----------|-----------|---------------------------------------------|
+| **Legal basis** | eIDAS qualified trust service; QSCD-certified | Regulation (EU) 2024/1183 |
+| **Authentication model** | App-based, QR-code initiation; PIN-based two-factor | Wallet-based with PID at high LoA; selective disclosure of attributes |
+| **Signing capability** | Qualified Electronic Signatures (QES) via QSCD | QES available through integrated remote signing services |
+| **Cross-border recognition** | EU-wide under eIDAS as QTSP-issued | Cross-border acceptance required by regulation |
+| **Bank acceptance obligation** | Voluntary | Conditionally mandatory under Article 5f(2), as described in §1 |
+| **Cost to banks** | Per-transaction pricing (€0.0066–0.0475); no licence fees | Wallet issuance free to citizens; commercial models for trust service providers unresolved |
+| **PSD2/SCA compliance** | Established integration | Conflict identified between PSD2 SCA and eIDAS 2.0 "strong user authentication"; EBA RTS on wallet use in payments still pending ([Dutch Payments Association, Oct 2025/Feb 2026](https://www.betaalvereniging.nl/en/knowledge-base/digital-identity/eidas-2-and-payments/)) |
+| **Current readiness** | Production-ready since July 2025; banks deploying mid-2026 | ~30–50 wallets projected by Dec 2026; not fully interoperable ([Biometric Update, Dec 2025](https://www.biometricupdate.com/202512/will-the-eudi-wallet-be-ready-in-2026-experts-say-probably-not)) |
+
+### 7.2 Alternative explanations evaluated
+
+- **Commercial / revenue-sharing friction:** weak. SK's pricing is published per transaction with no licence fees, and no public pricing dispute between banks and SK was found. The one documented contractual penalty incident (LHV receiving a penalty for Mobile-ID outages in 2020) was resolved. ([SK ID Solutions price list](https://www.skidsolutions.eu/price-list/))
+- **Regulatory liability shift:** unlikely to be a delay driver. Fourthline's analysis argues EUDIW shifts liability *from banks to member states* for government-issued credentials, while RegTech Analyst cautions that firms remain accountable for how credentials are validated; the Dutch Central Bank has clarified EUDIW can be used for Wwft-compliant KYC at substantial/high assurance levels (Stibbe). If anything, this favours upgrading identity infrastructure. ([Fourthline](https://www.fourthline.com/blog/why-banks-should-care-about-qualified-electronic-signatures-in-2026), [RegTech Analyst, Mar 2026](https://regtechanalyst.com/how-can-financial-institutions-leverage-eidas-2-0-for-strong-growth/), [Stibbe, Dec 2025](https://www.stibbe.com/publications-and-insights/eidas-20-key-implications-for-financial-institutions-in-the-dutch-market))
+- **Legacy integration cost and inertia:** strong secondary driver. Swedbank cited technical complexity; Smart-ID+ requires API v3 migration, QR-flow UX changes and certificate trust-chain updates. Authentigate and Smart-ID's incremental app upgrade reduce, but do not eliminate, that work. All four banks cited development timelines measured in months. ([ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade), [ERR News, Jun 2026](https://news.err.ee/1610054356/banks-taking-on-scammers-with-new-smart-id-upgrade))
+- **Competition from passkeys or bank consortia:** not a demonstrated driver. The FIDO Alliance positions passkeys as complementary to EUDIW; the NOBID consortium (six countries, more than 30 partners) is piloting EUDIW-based payment identity, and Smart-ID remained dominant in Estonia with nearly 60% share. ([FIDO Alliance, Sep 2025](https://fidoalliance.org/passkeys-and-verifiable-digital-credentials-a-harmonized-path-to-secure-digital-identity/), [eIDAS Pro, Apr 2026](https://eidas-pro.com/blog/potential-pilot-final-results-6-use-cases-5-lessons-relying-parties), [ERR News, Jan 2026](https://news.err.ee/1609925612/banks-not-rushing-into-smart-id-security-upgrade))
+- **Strategic and competitive positioning:** SK's eIDAS 2.0 certification, Authentigate platform and Belgium expansion point to a coexistence strategy rather than a bet against EUDIW; commentary from the Estonian side frames the market in terms of trust and competition rather than replacement. ([e-Estonia, Apr 2026](https://e-estonia.com/trust-and-competition_in-digital-identity-in-europe/))
 
 ## Key Takeaways
 
@@ -112,6 +163,20 @@ The strategy has shifted from "delay until EUDIW" to **"blend Smart-ID+ with fut
 10. [Smart-ID+: Experience the Next Generation](https://www.skidsolutions.eu/news/smart-id-experience-the-next-generation-of-secure-authentication-now/) — SK ID Solutions. Developer documentation for Smart-ID+.
 11. [EUDI Wallet Hub](https://www.eudi-wallet.eu/) — Comprehensive resource on EUDIW standards and use cases.
 12. Google AI Search synthesis (Jun 14, 2026) — Confirmed the EUDIW/Smart-ID+ priority conflict analysis, with supporting sources from IDnow, Truvity, Thede Consulting, ERR, and Sumsub.
+13. [SK ID Solutions receives new eIDAS 2.0 certification for qualified trust service](https://www.skidsolutions.eu/news/sk-id-solutions-receives-new-eidas-2-0-certification-for-qualified-trust-service/) — SK ID Solutions, May 28, 2026. Certification for a new qualified trust service.
+14. [2024: Launching Authentigate and Expanding Smart-ID](https://www.skidsolutions.eu/news/2024-launching-authentigate-and-expanding-smart-id/) — SK ID Solutions, Jan 15, 2025. Authentigate launch, Belgium expansion and Lithuania certificate figures.
+15. [From Estonia to Europe: 24 Years of Digital Trust](https://www.skidsolutions.eu/news/from-estonia-to-europe-24-years-of-digital-trust/) — SK ID Solutions, Dec 12, 2025. Zetes transition and continuing certificate support.
+16. [Price List of Smart-ID Service](https://www.skidsolutions.eu/price-list/) — SK ID Solutions, 2023–2026. Per-transaction pricing and integration fees.
+17. [Will the EUDI Wallet be ready in 2026? Experts say probably not](https://www.biometricupdate.com/202512/will-the-eudi-wallet-be-ready-in-2026-experts-say-probably-not) — Biometric Update, Dec 26, 2025. Wallet readiness and interoperability projections.
+18. [eIDAS 2 and payments](https://www.betaalvereniging.nl/en/knowledge-base/digital-identity/eidas-2-and-payments/) — Dutch Payments Association, Oct 2025 (updated Feb 2026). PSD2 SCA and eIDAS 2.0 alignment.
+19. [eIDAS 2.0: The digital identity revolution reshaping financial services](https://www.deloitte.com/lu/en/our-thinking/future-of-advice/eidas-2-0-digital-identity-revolution-reshaping-financial-services.html) — Deloitte Luxembourg, Feb 10, 2026. Financial-services implications.
+20. [Why Banks Should Care About Qualified Electronic Signatures in 2026](https://www.fourthline.com/blog/why-banks-should-care-about-qualified-electronic-signatures-in-2026) — Fourthline, 2026. Liability shift and QES use cases.
+21. [The elephant in the European Digital Identity Wallet room — how can actors get paid?](https://www.signicat.com/blog/the-elephant-in-the-european-digital-identity-wallet-room-how-can-actors-get-paid) — Signicat / Jon Ølnes, Mar 5, 2025. EUDIW payment-model uncertainty.
+22. [eIDAS 2.0: Key Implications for Financial Institutions in the Dutch Market](https://www.stibbe.com/publications-and-insights/eidas-20-key-implications-for-financial-institutions-in-the-dutch-market) — Stibbe, Dec 18, 2025. Dutch Central Bank guidance on EUDIW and Wwft KYC.
+23. [White Paper: Passkeys and Verifiable Digital Credentials: A Harmonized Path to Secure Digital Identity](https://fidoalliance.org/passkeys-and-verifiable-digital-credentials-a-harmonized-path-to-secure-digital-identity/) — FIDO Alliance, Sep 22, 2025. Passkeys positioned as complementary to EUDIW.
+24. [POTENTIAL Pilot Final Results: 6 Use Cases, 5 Lessons for Every Relying Party](https://eidas-pro.com/blog/potential-pilot-final-results-6-use-cases-5-lessons-relying-parties) — eIDAS Pro Blog, Apr 27, 2026. Large-scale pilot results.
+25. [Trust and competition in digital identity in Europe](https://e-estonia.com/trust-and-competition_in-digital-identity-in-europe/) — e-Estonia (Kalev Pihl interview), Apr 20, 2026. SK's positioning on competition and EUDIW.
+26. [How can financial institutions leverage eIDAS 2.0 for strong growth?](https://regtechanalyst.com/how-can-financial-institutions-leverage-eidas-2-0-for-strong-growth/) — RegTech Analyst, Mar 12, 2026. Credential-validation accountability under EUDIW.
 
 ## Methodology
 
@@ -125,3 +190,4 @@ The strategy has shifted from "delay until EUDIW" to **"blend Smart-ID+ with fut
   - What is the security gap Smart-ID+ addresses?
   - What does the June 2026 rollout mean for the stall narrative?
 - Tools used: firecrawl-mcp (primary), Google AI Search (supplementary)
+- **Limitations:** primary evidence is concentrated on the Estonian/Baltic market as the Smart-ID+ lead deployment region, cross-referenced with pan-European regulatory analysis; public disclosure by individual banks on internal strategic decision-making is limited.
