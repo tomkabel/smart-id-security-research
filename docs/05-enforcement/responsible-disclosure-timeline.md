@@ -38,7 +38,7 @@ This document provides a complete, chronological record of the vulnerability dis
 | 2026-01 | Arnis Paršovs (University of Tartu) publishes public critique of Smart-ID security failures, corroborating independent findings |
 | 2026-01-31 | Public awareness effectiveness research completed (see [Public Awareness Effectiveness](../06-supplementary-research/public-awareness-effectiveness.md)) |
 | 2026-02-01 | Legal enforcement analysis completed (see [Enforcement Strategy](./enforcement-strategy.md)) |
-| 2026-02-12 | Tom Kristian Abel op-ed published in Estonian media (Postimees / ERR / Delfi) |
+| 2026-02-12 | Tom Kristian Abel op-ed published in Estonian media |
 
 ### Phase 4: Formal Regulatory Submissions (2026 Q2)
 
