@@ -189,3 +189,13 @@ skills-lock.json
 
 .commandcode/
 pnpm*
+
+# agent-graph local files
+/.agent-graph/
+/.pi/mcp.json
+/.claude/settings.json.bak
+/graphify-out/
+/.code-review-graph/
+/.mcp.json
+# Added by code-review-graph
+.code-review-graph/
