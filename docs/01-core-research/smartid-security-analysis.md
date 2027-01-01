@@ -94,7 +94,7 @@ For the complete technical architecture, see [FIDO2 Pivot Analysis](../06-supple
 1. Mandate cryptographic origin binding for high-assurance authentication
 2. Establish liability frameworks shifting risk from users to service providers
 3. Require security assessments aligned with NIST SP 800-63-4
-4. Issue formal precepts under EUTS § 36 for non-compliant trust services
+4. Issue formal precepts under KorS § 28 (within EUTS § 22 state supervision) for non-compliant trust services
 :::
 
 ### For Service Providers

@@ -1,9 +1,9 @@
 # Smart-ID+ Migration Stall: The EUDIW Priority Conflict
-*Generated: 2026-06-14 | Sources: 26 | Confidence: High*
+*Generated: 2026-06-14 | Sources: 27 | Confidence: High*
 
 ## Executive Summary
 
-Estonian banks delayed Smart-ID+ implementation for over a year after its June 2025 release; this report's hypothesis is that finite IT development resources were partly redirected toward the EU Digital Identity Wallet (EUDIW) obligations under eIDAS 2.0 Article 5f, though no direct bank statement confirms this causal link (see §3.1 below). Article 5f(2) creates a conditional acceptance obligation — it applies only to private relying parties already legally or contractually required to use strong user authentication, excludes micro and small enterprises, is triggered only on a user's voluntary request, and runs 36 months from the entry into force of the implementing acts under Article 5a(23)/5c(6) (those acts were adopted in late 2024) — it is not a blanket "all banks must accept EUDIW" mandate, and Article 5f itself specifies no particular sanction for non-compliance. Smart-ID+ remains an optional, regional security upgrade with no comparable legal deadline. The deadlock has now broken: as of June 2026, Bigbank became the first bank to launch Smart-ID+ (11 June), LHV was set to follow on 16 June, and Swedbank and SEB plan rollout by end of year.
+Estonian banks delayed Smart-ID+ implementation for over a year after its June 2025 release; this report's hypothesis is that finite IT development resources were partly redirected toward the EU Digital Identity Wallet (EUDIW) obligations under eIDAS 2.0 Article 5f, though no direct bank statement confirms this causal link (see §3.1 below). Article 5f(2) creates a conditional acceptance obligation — it applies only to private relying parties already legally or contractually required to use strong user authentication, excludes micro and small enterprises, is triggered only on a user's voluntary request, and runs 36 months from the entry into force of the implementing acts under Article 5a(23)/5c(6) (adopted 28 November 2024, published 4 December 2024), commonly reported as end of December 2027 — it is not a blanket "all banks must accept EUDIW" mandate, and Article 5f itself specifies no particular sanction for non-compliance. Smart-ID+ remains an optional, regional security upgrade with no comparable legal deadline. The deadlock has now broken: as of June 2026, Bigbank became the first bank to launch Smart-ID+ (11 June), LHV was set to follow on 16 June, and Swedbank and SEB plan rollout by end of year.
 
 ## 1. The Resource Bottleneck: Two Competing Mandates
 
@@ -12,7 +12,7 @@ Banks in Estonia (and the broader EU) operate on rigid IT roadmaps with finite e
 | Factor | EUDIW Mandate | Smart-ID+ |
 |--------|--------------|-----------|
 | **Legal force** | Conditionally mandatory for qualifying private relying parties (eIDAS 2.0, Art. 5f(2)); excludes micro/small enterprises; triggered only where strong authentication is already legally/contractually required, and only on user request | Optional / voluntary |
-| **Deadline** | ~36 months after entry into force of the Art. 5a(23)/5c(6) implementing acts (adopted late 2024) — approx. late 2027, not a fixed date confirmed in this report | No legal deadline |
+| **Deadline** | 36 months after entry into force of the Art. 5a(23)/5c(6) implementing acts (adopted 28 Nov 2024, published 4 Dec 2024) — commonly reported as end of December 2027 | No legal deadline |
 | **Scope** | EU-wide for qualifying relying parties (public sector under Art. 5f(1); qualifying private relying parties under Art. 5f(2), excluding micro/small enterprises) | Primarily Estonia, Baltic region |
 | **Penalty for non-compliance** | Not specified in Article 5f itself; general eIDAS/national supervisory enforcement would apply | None |
 | **Integration complexity** | Massive — new architecture, cryptography, trust frameworks | Moderate — QR-based auth flow, API upgrade |
@@ -39,10 +39,10 @@ Swedbank's head of financial crime prevention, Raul Vahtra, confirmed in January
 The eIDAS 2.0 regulation created an inescapable compliance cascade that consumed bank IT planning:
 
 - **May 2024**: eIDAS 2.0 entered into force, starting the clock
-- **Q2 2025**: Implementing Acts published — technical standards finalized ([eIDAS Readiness](https://eidasreadiness.com/eidas-2-timeline))
+- **28 November 2024 / 4 December 2024**: Key implementing acts adopted and published — technical standards finalized (not Q2 2025 as earlier drafts of this timeline stated) ([eIDAS Readiness](https://eidasreadiness.com/eidas-2-timeline))
 - **Q4 2025**: Large-Scale Pilots delivered final results across finance, healthcare, travel
-- **H1 2026**: Member states must make wallets available to citizens
-- **~Late 2027** (36 months after the Article 5a(23)/5c(6) implementing acts, adopted late 2024, enter into force): **Qualifying private relying parties** — those already required by Union or national law or by contract to use strong user authentication, excluding micro and small enterprises — must accept EUDIW upon a user's voluntary request. This is not a universal "all EU banks" mandate, and Article 5f does not itself specify that KYC onboarding, login, and high-value transfers are the covered processes; those categories are illustrative sector examples in the source commentary, not a statutory list. ([Truvity, Sep 2025](https://www.truvity.com/blog/your-banks-first-3-steps-to-eidas-2-0-compliance))
+- **End of 2026** (24 months after the Art. 5a(23) implementing act's adoption): Member states must make wallets available to citizens — not H1 2026 as earlier drafts of this timeline stated
+- **End of December 2027** (36 months after the Article 5a(23)/5c(6) implementing acts, adopted 28 November 2024 and published 4 December 2024, enter into force): **Qualifying private relying parties** — those already required by Union or national law or by contract to use strong user authentication *for online identification*, excluding micro and small enterprises — must accept EUDIW upon a user's voluntary request. Article 5f(2) is distinct from, and does not create, a general PSD2 Strong Customer Authentication (SCA) obligation for all banks — the two frameworks address different authentication requirements and should not be conflated. This is not a universal "all EU banks" mandate, and Article 5f does not itself specify that KYC onboarding, login, and high-value transfers are the covered processes; those categories are illustrative sector examples in the source commentary, not a statutory list. ([Truvity, Sep 2025](https://www.truvity.com/blog/your-banks-first-3-steps-to-eidas-2-0-compliance))
 
 > *"Where private relying parties … are required by Union or national law to use strong user authentication for online identification … also accept European Digital Identity Wallets."* — eIDAS 2.0, Article 5f(2)
 
@@ -72,7 +72,7 @@ The Estonian state cannot compel banks to adopt Smart-ID+. Banks fall under the 
 
 Smart-ID commands nearly **60% market share** in Estonia (vs. ~23% for ID card, remainder for Mobiil-ID). The system's critical weakness: authentication can be initiated remotely, meaning a fraudster only needs to trick a victim into confirming a Smart-ID prompt on their phone during a phone call. Unlike the old code-card system, Smart-ID has **no payment limit**.
 
-The scale: fraud cases in Estonia reached **€23 million** in 2025. Paršovs argued that banks, not victims, should bear responsibility because "it is the bank's responsibility not to accept insecure authentication methods." ([BNN News, Jan 2026](https://bnn-news.com/cybersecurity-expert-estonian-banks-fail-to-implement-security-measures-against-smart-id-phishing-276140))
+The scale: RIA reported that people in Estonia lost **€29 million** to fraud in 2025. Paršovs argued that banks, not victims, should bear responsibility because "it is the bank's responsibility not to accept insecure authentication methods." ([RIA, Feb 2026](https://www.ria.ee/en/surge-scams-costs-estonian-people-29-million-euros); [BNN News, Jan 2026](https://bnn-news.com/cybersecurity-expert-estonian-banks-fail-to-implement-security-measures-against-smart-id-phishing-276140))
 
 Smart-ID+ addresses this by:
 - **Same-device auth**: On smartphones, authentication can only be initiated from the same device — this flow does close the remote phone-call phishing vector.
@@ -84,7 +84,7 @@ Smart-ID+ addresses this by:
 The deadlock has now broken, driven by three converging factors:
 
 1. **EUDIW specifications stabilized**: Implementing acts are published, ARF is mature, large-scale pilots are complete
-2. **Fraud pressure became untenable**: €23M in fraud losses created public and regulatory pressure
+2. **Fraud pressure became untenable**: €29M in fraud losses created public and regulatory pressure
 3. **Phased approach emerged**: Banks can implement Smart-ID+ as an interim security layer while EUDIW integration proceeds in parallel
 
 The rollout sequence as of June 13, 2026:
@@ -177,6 +177,7 @@ The two address overlapping but distinct domains. Smart-ID+ is an existing authe
 24. [POTENTIAL Pilot Final Results: 6 Use Cases, 5 Lessons for Every Relying Party](https://eidas-pro.com/blog/potential-pilot-final-results-6-use-cases-5-lessons-relying-parties) — eIDAS Pro Blog, Apr 27, 2026. Large-scale pilot results.
 25. [Trust and competition in digital identity in Europe](https://e-estonia.com/trust-and-competition_in-digital-identity-in-europe/) — e-Estonia (Kalev Pihl interview), Apr 20, 2026. SK's positioning on competition and EUDIW.
 26. [How can financial institutions leverage eIDAS 2.0 for strong growth?](https://regtechanalyst.com/how-can-financial-institutions-leverage-eidas-2-0-for-strong-growth/) — RegTech Analyst, Mar 12, 2026. Credential-validation accountability under EUDIW.
+27. [A surge in scams costs Estonian people 29 million euros](https://www.ria.ee/en/surge-scams-costs-estonian-people-29-million-euros) — RIA, Feb 11, 2026. 2025 fraud-loss total for Estonia.
 
 ## Methodology
 
