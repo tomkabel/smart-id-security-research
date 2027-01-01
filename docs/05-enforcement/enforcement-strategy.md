@@ -148,7 +148,7 @@ A hypothetical enforcement pathway would involve:
 2. **Independent audit:** Mandate submission of a new conformity assessment report from an accredited auditor confirming closure of the identified vulnerability.
 3. **Non-compliance penalty:** Failure to remediate within the compliance period would expose the provider to penalty payments (*sunniraha*, under ATSS §§ 2 and 10, following a KorS § 28 precept) and potential revocation of qualified trust service provider authorisation under EUTS § 9(2).
 
-The FIDO2 Pivot Analysis (see [FIDO2 Pivot Analysis](../06-supplementary-research/fido2-pivot-analysis.md)) demonstrates that the technical capability to remediate exists. The question is regulatory will, not technical feasibility.
+The [FIDO2 Pivot Analysis](../06-supplementary-research/fido2-pivot-analysis.md) lays out a general remediation architecture (FIDO2/WebAuthn with Cloud Signature Consortium integration) that is technically achievable in principle. It does not establish that SK ID Solutions specifically has evaluated, committed to, or could feasibly certify and migrate to this architecture on any particular timeline — that is a proposed remediation path this research recommends regulators require be assessed, not a demonstrated capability of the vendor. Whether it is achievable in practice for SK ID Solutions is a question this research has not verified with the vendor.
 
 ---
 
