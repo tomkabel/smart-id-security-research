@@ -199,3 +199,10 @@ pnpm*
 /.mcp.json
 # Added by code-review-graph
 .code-review-graph/
+
+# Installed graphify skill copies (recreate with graphify's installer)
+/.claude/CLAUDE.md
+/.claude/skills/graphify/
+/.codex/skills/graphify/
+/.hermes/skills/graphify/
+*.graphify-bak
